@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Roll the Dice</h1>
+        <div class="scene">
+            <div class="cube" id="dice">
+                <div class="face front"><img src="assets/face-1.svg" alt="Face 1"></div>
+                <div class="face back"><img src="assets/face-6.svg" alt="Face 6"></div>
+                <div class="face right"><img src="assets/face-3.svg" alt="Face 3"></div>
+                <div class="face left"><img src="assets/face-4.svg" alt="Face 4"></div>
+                <div class="face top"><img src="assets/face-2.svg" alt="Face 2"></div>
+                <div class="face bottom"><img src="assets/face-5.svg" alt="Face 5"></div>
+            </div>
+        </div>
+        <button id="roll-btn">Roll Dice</button>
+    </div>
+
+    <div class="hidden-images">
+        <!-- Hidden images as requested by the user -->
+        <img id="dice-1" src="assets/face-1.svg" alt="Dice 1">
+        <img id="dice-2" src="assets/face-2.svg" alt="Dice 2">
+        <img id="dice-3" src="assets/face-3.svg" alt="Dice 3">
+        <img id="dice-4" src="assets/face-4.svg" alt="Dice 4">
+        <img id="dice-5" src="assets/face-5.svg" alt="Dice 5">
+        <img id="dice-6" src="assets/face-6.svg" alt="Dice 6">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
